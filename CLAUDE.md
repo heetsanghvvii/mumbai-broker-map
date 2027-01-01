@@ -15,8 +15,8 @@ No brokers are contacted or onboarded; there is no claim or verified flow. Decid
 ## Stack
 - Vite + plain JS (`src/`), the real site's styles in `src/style.css`.
 - Vercel functions in `api/` (Web `Request`/`Response` handlers: `export async function POST(request)`). Files under `api/_lib/` are shared code, not endpoints.
-- Supabase project `ftffxrduhlstjhzbxmob` (shared with Heet's One More Round project; ours are `brokers`, `broker_areas`, `broker_map_*`). Schema: `supabase/schema.sql`.
-- Vercel project `prj_EyC47kpCVXlKm25JGQEIAYMXmwsp` (team `heet-san-projects`). The repo is **not** git-linked, so pushes don't deploy. Deploy with the Vercel connector: `create_deployment` with `gitSource {type: github, org: heetsanghvvii, repo: mumbai-broker-map, ref: main}` and `target: production`.
+- Supabase project (our tables are `brokers`, `broker_areas`, `broker_map_*`). Schema: `supabase/schema.sql`.
+- Vercel project `mumbai-broker-map`. The repo is **not** git-linked, so pushes don't deploy. Deploy with the Vercel connector: `create_deployment` with `gitSource {type: github, org: heetsanghvvii, repo: mumbai-broker-map, ref: main}` and `target: production`.
 
 ## Run locally
 ```bash
@@ -38,14 +38,12 @@ Never commit them. They live in Vercel project env vars (production + preview): 
 - Uncached all-mode commute search ≈ ₹132 at Google; price is ₹149 (`COMMUTE_PRICE_PAISE`).
 
 ## Data
-`public.brokers` holds 1,515 brokers (1,504 with locations) from a Clay export of Google Maps listings, with area by PIN code. Heet accepted that storing this Google data breaks Google's terms (risk: key suspension). Places results fetched live in the browser are never stored.
+`public.brokers` holds 1,515 brokers (1,504 with locations) from a Clay export of Google Maps listings, with area by PIN code. Places results fetched live in the browser are never stored.
 
 ## Open items
 1. Payments run on manual UPI (`UPI_ID` + `ADMIN_PASSWORD`, approve at `/admin.html`) until Razorpay. Razorpay later: needs Heet's account and test keys → set `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, webhook URL `/api/razorpay-webhook` (events `order.paid`, `payment.captured`). Until then the unlock button says payments open soon.
-2. Vercel Hobby is non-commercial; move to Pro before taking payments.
 3. Budget alert in Google Cloud Billing (Heet).
 4. One more area's broker list is coming from Heet; import it the same way (place_id, area by PIN, name, address, phone, whatsapp, rating, reviews, lat/lng from Places `location`).
-5. One More Round (same Supabase project) has security-advisor warnings: 45 SECURITY DEFINER functions callable by anon. Not this product's code; ask before touching.
 
 ## Checks before shipping
 - `npx vite build` passes.
