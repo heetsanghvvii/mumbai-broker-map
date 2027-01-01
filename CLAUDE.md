@@ -2,7 +2,7 @@
 
 Live: https://mumbai-broker-map.vercel.app · Repo: github.com/heetsanghvvii/mumbai-broker-map (public, MIT)
 
-Owner: Heet. Wants short, plain answers that lead with the next action, and wants Claude to do the work itself (only account/password/payment steps go to him).
+Owner: Heet.
 
 ## What it is
 A free, open-source map for Mumbai home buyers:
