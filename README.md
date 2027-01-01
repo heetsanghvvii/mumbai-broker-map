@@ -1,6 +1,6 @@
 # Mumbai Broker Map
 
-> An open-source map that helps Mumbai home buyers and renters find a real estate broker near the building they care about. Building and area search are free; the full commute map is a one-time ₹149 unlock. **Live: [mumbai-broker-map.vercel.app](https://mumbai-broker-map.vercel.app)** · **[Read the PRD](docs/PRD.md)**
+> An open-source map that helps Mumbai home buyers and renters find a real estate broker near the building they care about. Building and area search are free; the full commute map is a one-time ₹149 unlock. **Live: [mumbai-broker-map.vercel.app](https://mumbai-broker-map.vercel.app)** · **[Read the PRD](docs/PRD.md)** · **[Business plan](docs/Business_Plan.pdf)**
 >
 > Product by [Heet Sanghvi](https://github.com/heetsanghvvii), Product Manager. I scoped, priced and shipped it.
 
