@@ -1,6 +1,6 @@
 # PRD: Mumbai Broker Map
 
-**Owner:** Heet Sanghvi (Product) · **Status:** Live, v1 · **Link:** [mumbai-broker-map.vercel.app](https://mumbai-broker-map.vercel.app)
+**Owner:** Heet Sanghvi (Product) · **Status:** Launched as v1, now paused
 
 ## 1. Problem
 
@@ -71,7 +71,7 @@ What this tells me:
 - **Cache rate matters more than price.** At 90% cached instead of 60%, the same traffic costs ₹26,400.
 - Revenue is before tax and payment fees.
 
-### What the live product does today
+### What version 1 does with its caps on
 
 The daily caps mean the bill above cannot happen now. They allow roughly 3 new car searches and 6 new train searches a day on the free tier, for a full 25-area search. At list prices, all the commute caps together top out near ₹51,000 a month, before free usage.
 
